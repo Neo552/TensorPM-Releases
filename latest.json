@@ -1,27 +1,27 @@
 {
-  "tag_name": "v1.46.6",
-  "name": "TensorPM v1.46.6",
-  "published_at": "2026-11-30T22:04:37Z",
+  "tag_name": "v1.46.7",
+  "name": "TensorPM v1.46.7",
+  "published_at": "2026-12-14T00:28:09Z",
   "prerelease": false,
   "draft": false,
-  "body": "# Changelog - v1.46.6\n\nThis patch fixes the sync of Telegram conversations in cloud workspaces.\n\n## 🐛 Bug Fixes\n\n- **Telegram messages in cloud workspaces:** messages that arrived through the Telegram connection\n  were saved under an identifier the cloud does not accept. TensorPM kept trying to upload them,\n  about twice a minute, without ever succeeding. New Telegram messages now get an identifier the\n  cloud accepts, so they sync to your other devices and to your team like any other chat message.\n- **Earlier Telegram messages:** messages saved before this update stay on the device where they\n  arrived. TensorPM no longer tries to upload them again and again, and they no longer show up as\n  a sync problem.\n\n## 📝 Notes\n\n- Nothing is lost: earlier Telegram messages remain in their chat on that device.\n- No action needed. The update installs like any other.\n\n---\n\n## 📅 Release Info\n\n- **Version**: 1.46.6\n- **Release Date**: 2026-11-30\n- **Previous Version**: 1.46.5\n- **Type**: Patch Release\n",
+  "body": "# Changelog - v1.46.7\n\nThis patch is a maintenance and security update. TensorPM looks and works the same as before.\n\n## 🏗️ Improvements\n\n- **Security fixes in the app engine:** TensorPM now runs on Electron 43.9.2. It brings the\n  Chromium, V8 and graphics security fixes Electron backported since the last release, and\n  Node.js 24.23.0 inside the app. These parts render every window, run the AI chat and open web\n  pages for the browser agent, so we ship their fixes promptly.\n- **AI provider libraries:** the libraries TensorPM uses to talk to OpenAI, Anthropic, Google and\n  the Codex subscription are on their current releases.\n- **Mail, documents and images:** current releases of the components that send and read mail,\n  create Word documents, render Markdown and process images, plus small fixes in the rich text\n  editor.\n\n## 📝 Notes\n\n- No action needed. The update installs like any other.\n- No change to your data or settings.\n\n---\n\n## 📅 Release Info\n\n- **Version**: 1.46.7\n- **Release Date**: 2026-12-14\n- **Previous Version**: 1.46.6\n- **Type**: Patch Release\n",
   "assets": [
     {
       "name": "TensorPM-Setup.exe",
-      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.6/TensorPM-Setup.exe",
-      "size": 165178176,
+      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.7/TensorPM-Setup.exe",
+      "size": 165713968,
       "download_count": 0
     },
     {
       "name": "TensorPM-macOS.dmg",
-      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.6/TensorPM-macOS.dmg",
-      "size": 198712327,
+      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.7/TensorPM-macOS.dmg",
+      "size": 199353200,
       "download_count": 0
     },
     {
       "name": "TensorPM-Linux.AppImage",
-      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.6/TensorPM-Linux.AppImage",
-      "size": 183604868,
+      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.7/TensorPM-Linux.AppImage",
+      "size": 183919126,
       "download_count": 0
     }
   ]
