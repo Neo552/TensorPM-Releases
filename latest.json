@@ -1,27 +1,27 @@
 {
-  "tag_name": "v1.46.7",
-  "name": "TensorPM v1.46.7",
-  "published_at": "2026-12-14T00:28:09Z",
+  "tag_name": "v1.46.8",
+  "name": "TensorPM v1.46.8",
+  "published_at": "2026-12-19T02:11:05Z",
   "prerelease": false,
   "draft": false,
-  "body": "# Changelog - v1.46.7\n\nThis patch is a maintenance and security update. TensorPM looks and works the same as before.\n\n## 🏗️ Improvements\n\n- **Security fixes in the app engine:** TensorPM now runs on Electron 43.9.2. It brings the\n  Chromium, V8 and graphics security fixes Electron backported since the last release, and\n  Node.js 24.23.0 inside the app. These parts render every window, run the AI chat and open web\n  pages for the browser agent, so we ship their fixes promptly.\n- **AI provider libraries:** the libraries TensorPM uses to talk to OpenAI, Anthropic, Google and\n  the Codex subscription are on their current releases.\n- **Mail, documents and images:** current releases of the components that send and read mail,\n  create Word documents, render Markdown and process images, plus small fixes in the rich text\n  editor.\n\n## 📝 Notes\n\n- No action needed. The update installs like any other.\n- No change to your data or settings.\n\n---\n\n## 📅 Release Info\n\n- **Version**: 1.46.7\n- **Release Date**: 2026-12-14\n- **Previous Version**: 1.46.6\n- **Type**: Patch Release\n",
+  "body": "# Changelog - v1.46.8\n\nThis patch is a maintenance update. One visible change: diagrams are laid out by a new engine.\n\n## 🏗️ Improvements\n\n- **Diagrams in chat and artifacts:** TensorPM now uses Mermaid 12. Its new default layout engine\n  (ELK) arranges flowcharts, class, state, ER and other diagrams, so existing diagrams can look\n  differently arranged than before. Their content does not change.\n- **AI provider libraries:** the libraries TensorPM uses to talk to OpenAI, Anthropic and the\n  Codex subscription are on their current releases.\n- **Mail, Markdown and Excel export:** current releases of the components that send and read mail,\n  render Markdown and create Excel files, plus a smoother scrolling component for long lists.\n\n## 📝 Notes\n\n- No action needed. The update installs like any other.\n- No change to your data or settings.\n\n---\n\n## 📅 Release Info\n\n- **Version**: 1.46.8\n- **Release Date**: 2026-12-18\n- **Previous Version**: 1.46.7\n- **Type**: Patch Release\n",
   "assets": [
     {
       "name": "TensorPM-Setup.exe",
-      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.7/TensorPM-Setup.exe",
-      "size": 165713968,
+      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.8/TensorPM-Setup.exe",
+      "size": 166280648,
       "download_count": 0
     },
     {
       "name": "TensorPM-macOS.dmg",
-      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.7/TensorPM-macOS.dmg",
-      "size": 199353200,
+      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.8/TensorPM-macOS.dmg",
+      "size": 200158784,
       "download_count": 0
     },
     {
       "name": "TensorPM-Linux.AppImage",
-      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.7/TensorPM-Linux.AppImage",
-      "size": 183919126,
+      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.8/TensorPM-Linux.AppImage",
+      "size": 184817357,
       "download_count": 0
     }
   ]
