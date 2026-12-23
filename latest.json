@@ -1,27 +1,27 @@
 {
-  "tag_name": "v1.46.8",
-  "name": "TensorPM v1.46.8",
-  "published_at": "2026-12-19T02:11:05Z",
+  "tag_name": "v1.46.9",
+  "name": "TensorPM v1.46.9",
+  "published_at": "2026-12-23T16:41:59Z",
   "prerelease": false,
   "draft": false,
-  "body": "# Changelog - v1.46.8\n\nThis patch is a maintenance update. One visible change: diagrams are laid out by a new engine.\n\n## 🏗️ Improvements\n\n- **Diagrams in chat and artifacts:** TensorPM now uses Mermaid 12. Its new default layout engine\n  (ELK) arranges flowcharts, class, state, ER and other diagrams, so existing diagrams can look\n  differently arranged than before. Their content does not change.\n- **AI provider libraries:** the libraries TensorPM uses to talk to OpenAI, Anthropic and the\n  Codex subscription are on their current releases.\n- **Mail, Markdown and Excel export:** current releases of the components that send and read mail,\n  render Markdown and create Excel files, plus a smoother scrolling component for long lists.\n\n## 📝 Notes\n\n- No action needed. The update installs like any other.\n- No change to your data or settings.\n\n---\n\n## 📅 Release Info\n\n- **Version**: 1.46.8\n- **Release Date**: 2026-12-18\n- **Previous Version**: 1.46.7\n- **Type**: Patch Release\n",
+  "body": "# Changelog - v1.46.9\n\nThis release updates the AI model selection to the current generation and removes the models it replaces.\n\n## 🤖 AI models\n\n- **OpenAI:** GPT-6.3 Astra replaces GPT-6.2 Astra.\n- **Anthropic:** Claude Opus 5.6 and Claude Sonnet 5.6 replace Opus 5.5 and Sonnet 5.5.\n- **Google:** the selection is now Gemini 4 Neon and Gemini Helium. Carbon and Argon move to Neon,\n  Hydrogen moves to Helium.\n- **Mistral:** Mistral 5 Flash and Mistral 5 Nano are new. Nano replaces Mistral Small.\n- **Your selection carries over:** if you had chosen a model that is no longer offered, TensorPM\n  switches to its successor.\n\n## 🏗️ Improvements\n\n- **Safer tool use with Claude:** if Claude cannot produce a complete, valid tool call, TensorPM now\n  stops with a clear message instead of running it.\n- **Creating action items with your own Claude key:** works again with Claude Haiku 5.5 and also with\n  Opus 5.6. Haiku had refused these requests, so no action item was created.\n- **Browser agent with your own Claude key:** it works again with Claude Opus and Sonnet, which had\n  rejected its requests.\n- **Clearer messages in chat:** when the TensorPM AI service is overloaded or turns a request down,\n  the chat says so in your language instead of showing the provider's technical text.\n- **Libraries:** current releases of several bundled components.\n\n## 📝 Notes\n\n- **TensorPM AI now runs on Mistral 5** through Mistral's EU endpoint, with Google Gemini Helium\n  (global) as the fallback. This applies to every app version. The Mistral 5 models are in public\n  preview: Mistral may use inputs and outputs for training, and there is no opt-out. Details are in\n  the privacy policy on tensorpm.com. To rule this out, use your own provider key (Business) or a\n  local model.\n- **Claude Sonnet 5.6 and Mistral 5 always think.** If you had turned thinking off for their\n  predecessors, TensorPM uses the lowest level.\n- **Gemini Carbon and Argon users:** Neon starts at the low thinking level. You can raise it in the AI\n  settings.\n- **Claude Opus 5.6 with your own key:** Anthropic requires 30 days of data retention for this model.\n  Organizations with zero data retention get an error and should pick another model.\n- No action needed. The update installs like any other.\n\n---\n\n## 📅 Release Info\n\n- **Version**: 1.46.9\n- **Release Date**: 2026-12-23\n- **Previous Version**: 1.46.8\n- **Type**: Patch Release\n",
   "assets": [
     {
       "name": "TensorPM-Setup.exe",
-      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.8/TensorPM-Setup.exe",
-      "size": 166280648,
+      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.9/TensorPM-Setup.exe",
+      "size": 166329032,
       "download_count": 0
     },
     {
       "name": "TensorPM-macOS.dmg",
-      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.8/TensorPM-macOS.dmg",
-      "size": 200158784,
+      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.9/TensorPM-macOS.dmg",
+      "size": 200043753,
       "download_count": 0
     },
     {
       "name": "TensorPM-Linux.AppImage",
-      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.8/TensorPM-Linux.AppImage",
-      "size": 184817357,
+      "browser_download_url": "https://github.com/Neo552/TensorPM-Releases/releases/download/v1.46.9/TensorPM-Linux.AppImage",
+      "size": 185001588,
       "download_count": 0
     }
   ]
